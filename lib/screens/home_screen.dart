@@ -24,7 +24,7 @@ class HomeScreen extends StatelessWidget {
             ElevatedButton(
               onPressed: () {
                 context.read<DataProvider>().setMessage(
-                  "this is data from home screen",
+                  "this is data from home page",
                 );
 
                 Navigator.push(

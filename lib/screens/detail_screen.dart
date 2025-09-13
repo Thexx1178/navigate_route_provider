@@ -20,7 +20,7 @@ class DetailScreen extends StatelessWidget {
             ElevatedButton(
               onPressed: () {
                 context.read<DataProvider>().setMessage(
-                  'this is data from detail Screen',
+                  'this is data from detail page',
                 );
                 Navigator.pop(context);
               },
